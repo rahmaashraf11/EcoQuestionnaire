@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>استبيان استخدام ماكينة Eco Smart</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h3 {
+            text-align: center;
+            color: #2e7d32;
+        }
+        label {
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+        }
+        select, input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0 15px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+        }
+        textarea {
+            resize: vertical;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #256628;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>استبيان مدى احتياج المستخدمين لماكينة Eco Smart</h1>
+
+  
+    <form action="https://formspree.io/f/mgvgkwwg" method="POST">
+
+        <label>هل تعتقد أن تلوث البلاستيك يمثل مشكلة في منطقتك؟</label>
+        <select name="plastic_problem">
+            <option>نعم</option>
+            <option>إلى حد ما</option>
+            <option>لا</option>
+        </select>
+
+        <label>هل تواجه صعوبة في التخلص من زجاجات البلاستيك؟</label>
+        <select name="difficulty_disposal">
+            <option>نعم</option>
+            <option>أحيانًا</option>
+            <option>لا</option>
+        </select>
+
+        <label>كيف تتخلص من زجاجات البلاستيك؟</label>
+        <select name="plastic_disposal_method">
+            <option>أرميها في القمامة</option>
+            <option>أبيعها</option>
+            <option>أعيد استخدامها</option>
+            <option>أماكن إعادة التدوير</option>
+            <option>أخرى</option>
+        </select>
+
+ 
+
+        <label>هل ترغب في استخدام ماكينة ذكية تعطيك نقاط ومكافآت مقابل البلاستيك؟</label>
+        <select name="interest_using_machine">
+            <option>نعم بالتأكيد</option>
+            <option>ربما</option>
+            <option>غير مهتم</option>
+        </select>
+
+        <label>ما أكثر شيء يشجعك على استخدام الماكينة؟</label>
+        <select name="encouragement_factor">
+            <option>الحصول على نقاط/مكافآت</option>
+            <option>حماية البيئة</option>
+            <option>سهولة التخلص من البلاستيك</option>
+            <option>قرب المكان</option>
+        </select>
+
+        <label>ما نوع المكافأة التي تفضلها؟</label>
+        <select name="preferred_reward">
+            <option>خصومات مطاعم</option>
+            <option>خصم في المتاجر</option>
+            <option>شحن رصيد</option>
+            <option>هدايا</option>
+            <option>نقاط داخل التطبيق</option>
+        </select>
+>
+
+        <label>كم عدد زجاجات البلاستيك التي تستخدمها أسبوعيًا؟</label>
+        <select name="weekly_bottles">
+            <option>أقل من 5</option>
+            <option>5–10</option>
+            <option>10–20</option>
+            <option>أكثر من 20</option>
+        </select>
+
+        <label>هل تعرف أماكن لإعادة التدوير؟</label>
+        <select name="knows_recycle_places">
+            <option>نعم</option>
+            <option>نعم ولكن بعيدة</option>
+            <option>لا</option>
+        </select>
+
+        <label>ما المكان الأنسب لوضع الماكينة؟</label>
+        <select name="best_location">
+            <option>الجامعة</option>
+            <option>النادي</option>
+            <option>السوبر ماركت</option>
+            <option>المولات</option>
+            <option>الشارع الرئيسي</option>
+        </select>
+
+        <label>ما أكثر شيء قد يمنعك من استخدامها؟</label>
+        <select name="usage_barrier">
+            <option>المكان بعيد</option>
+            <option>عدم الثقة في المكافآت</option>
+            <option>الزحمة</option>
+            <option>عدم الاهتمام بالتدوير</option>
+            <option>الماكينة معقدة</option>
+        </select>
+
+        <label>ما رأيك في فكرة إضافة نقاط تلقائيًا داخل التطبيق لكل زجاجة؟</label>
+        <select name="opinion_on_app_points">
+            <option>ممتاز</option>
+            <option>جيد</option>
+            <option>يحتاج تحسين</option>
+            <option>غير مهم</option>
+        </select>
+
+        <label>هل لديك اقتراح لتحسين ماكينة Eco Smart؟</label>
+        <textarea name="suggestions" rows="3"></textarea>
+
+        <button type="submit">إرسال الإجابات</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
